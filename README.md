@@ -80,6 +80,6 @@ python -m pytest
 ## Roadmap
 
 - Add a web UI for live agent traces.
-- Add OpenAI, Anthropic, or local Ollama planner adapters.
+- Add hosted or local model planner adapters.
 - Add benchmark datasets for task completion quality.
 - Add sandboxed browser automation as a separate tool plugin.
