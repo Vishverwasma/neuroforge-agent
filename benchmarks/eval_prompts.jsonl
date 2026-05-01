@@ -1,0 +1,4 @@
+{"category":"math","prompt":"calculate 12 * (7 + 5)","expected_signal":"144"}
+{"category":"text","prompt":"summarize: AI agents plan, use tools, remember context, and verify work.","expected_signal":"Summary:"}
+{"category":"planning","prompt":"create a checklist for preparing for a machine learning interview","expected_signal":"- [ ]"}
+{"category":"files","prompt":"write file notes.txt with hello portfolio","expected_signal":"Wrote notes.txt"}
